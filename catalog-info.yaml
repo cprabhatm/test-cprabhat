@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Golden Path – Flask Service
+  description: test
+  annotations:
+    github.com/project-slug: /
+spec:
+  type: service
+  owner: cprabhat
+  lifecycle: experimental
